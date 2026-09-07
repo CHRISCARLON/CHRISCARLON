@@ -2,7 +2,7 @@
 
 I'm Chris and I'm based in Leeds.
 
-I currently work as a Data Scientist for GeoPlace and have a background in languages, social sciences, and data analysis.
+I currently work as a Data Scientist for HomeSalePack and have a background in languages, social sciences, and data analysis.
 
 ## Contact me
 
@@ -17,7 +17,7 @@ I sometimes post about what I am working on here: [ccarlon.dev](https://www.ccar
 - Geo Matcher: [here](https://github.com/CHRISCARLON/geo-matcher)
 - Road Stat API: [here](https://chriscarlon.github.io/road-stat-docs/)
 - USRN Engine: [here](https://www.usrnengine.com)
-- Rust hex grid for the British National Grid: [here](https://chriscarlon.github.io/n3gb-rs-docs/)
+- N3gb-rs *(H3 inspired hex grid implementation for the British National Grid)*: [here](https://chriscarlon.github.io/n3gb-rs-docs/)
 - Underground assets, street works, and infrastructure data
 - Unique Street Reference Numbers (USRNs) & Unique Property Reference Numbers (UPRNs)
 - Probably reading about Louis Pasteur

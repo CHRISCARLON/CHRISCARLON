@@ -2,7 +2,7 @@
 
 I'm Chris and I'm based in Leeds.
 
-I currently work as a Data Scientist for HomeSalePack and have a background in languages, social sciences, and geospatial data.
+I currently work as a Data Scientist for HomeSalePack/Vecta Law and have a background in languages, social sciences, and geospatial data.
 
 ## Contact me
 
